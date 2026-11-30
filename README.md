@@ -11,7 +11,8 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
+Playtest: Overall, the game is well structured, as I could see the check marks and the objects to kick. I liked the smooth animations that the player has. All the objects are clearly organized. Some of the improvements would be to the platform, where currently the player is like floating. It would be great if it visually showed that the player is touching the ground. Also, I think you set up the screen size incorrectly, so I could not see the full screen. Make sure to adjust that. I like the decoration; I could easily identify the floor and the wall. Overall, the game is well-designed, so most of the game objects are clear.
+
 
 #### Report 2
 TODO.
