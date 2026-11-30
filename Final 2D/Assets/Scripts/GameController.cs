@@ -9,6 +9,7 @@ public class GameController : MonoBehaviour
     [SerializeField] private GameOverUI _gameOverUI;
     [SerializeField] private Player _player;
     [SerializeField] private float _maxTimeSeconds;
+    [SerializeField] private List<GameObject> _requiredItems = new List<GameObject>();
     // Add a member variable that's a LIST (or ARRAY) of all of the objects
     //      that the player is required to kick.
     // This variable should be editable from the inspector.
@@ -23,6 +24,8 @@ public class GameController : MonoBehaviour
     private void Start()
     {
         SetGameEnabled(false);
+
+        _hud.SetRequiredItems(_requiredItems);
 
         // Tell the HUD what the required items are.
     }
@@ -89,8 +92,9 @@ public class GameController : MonoBehaviour
     // ------------------------------------------------------------------------
     // You will need to ADD PARAMETERS to this method to represent the GameObject
     //  kicked and the rarity of that object.
-    public void Kicked()
+    public void Kicked(GameObject item)
     {
+        _hud.KickedItem(item);
         // Use a switch statement.
         // Based on the rarity of the object kicked, change the number of points
         //      for that rarity category.

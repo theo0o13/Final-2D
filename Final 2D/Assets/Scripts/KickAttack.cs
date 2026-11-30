@@ -5,12 +5,31 @@ public class KickAttack : MonoBehaviour
     [SerializeField] public float _lifetime = 0.1f;
     [SerializeField] private Vector3 _kickAmount = Vector3.up;
 
+    private float _timer;
     // Add a member variable to represent the timer.
 
     // ------------------------------------------------------------------------
     private void OnEnable()
     {
-        // Setup timer
+        _timer = _lifetime;
+    }
+
+    private void Update(){
+        _timer -= Time.deltaTime;
+
+        if (_timer <= 0){
+            gameObject.SetActive(false);
+        }
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        Kickable kickable = collision.GetComponent<Kickable>();
+
+        if (kickable != null)
+        {
+            kickable.Kick(_kickAmount);
+        }
     }
 
     // ------------------------------------------------------------------------

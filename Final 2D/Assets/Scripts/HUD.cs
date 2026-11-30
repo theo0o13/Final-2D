@@ -6,6 +6,7 @@ public class HUD : MonoBehaviour
 {
     [SerializeField] private Transform _checklistParent;
     [SerializeField] private ChecklistItemUI _checklistItemPrefab;
+    [SerializeField] private TMP_Text _timerText;
     // Add member variables for all of the Text you'll need to update.
 
     private List<ChecklistItemUI> _checklistItems;
@@ -13,6 +14,13 @@ public class HUD : MonoBehaviour
     // ------------------------------------------------------------------------
     public void SetRequiredItems (List<GameObject> items)
     {
+        _checklistItems = new List<ChecklistItemUI>();
+
+        foreach (GameObject item in items){
+            ChecklistItemUI newItem = Instantiate(_checklistItemPrefab, _checklistParent);
+            newItem.SetItem(item);
+            _checklistItems.Add(newItem);
+        }
         // For every entry in 'items',
         //      create a new ChecklistItemUI GameObject.
         // Set its parent to _checklistParent.
@@ -23,10 +31,13 @@ public class HUD : MonoBehaviour
     // ------------------------------------------------------------------------
     public void KickedItem(GameObject item)
     {
-        // Find the ChecklistItem in _checklistItems whose required item is the
-        //      'item' input for this method.
-        // Tell that item we found it!
+        foreach (ChecklistItemUI checklistItem in _checklistItems){
+            if (checklistItem._requiredItem == item){
+                checklistItem.FoundItem();
+            }
+        }
     }
+
 
     // ------------------------------------------------------------------------
     public void UpdatePointsText (int commonPoints, int uncommonPoints, int rarePoints)
@@ -35,8 +46,7 @@ public class HUD : MonoBehaviour
     }
 
     // ------------------------------------------------------------------------
-    public void UpdateTimerText (float timeLeft)
-    {
-        // Update the timer text.
+    public void UpdateTimerText(float timeLeft){
+        _timerText.text = Mathf.CeilToInt(Mathf.Max(0, timeLeft)).ToString();
     }
 }

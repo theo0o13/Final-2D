@@ -1,7 +1,9 @@
 # GDIM 31 Final: 2D
 ## Devlogs
 ### Milestone 1
-TODO.
+
+One of the challenges that I faced during the project was all about the kick. The instructions were clear that if I followed them directly, I would not have any trouble. But the thing is It was challenging for me to organize and identify each codes to connect each other and putting them specific part so it could work. To solve these problems, I checked previous games where the player had to kick the rat and it tirggers to explode and spread. Since, for the final project, I had to do it all by myself, it was difficult to find the issues that I faced. Nevertheless, I looked back at the previous projects to actually get the function to work. Especially for KickAttack, it was hard to connect. The first time, I directly connected with the player, but it did not work because it was supposed to be on the LeftKick and RightKick. Which was confusing, but I noticed since they make the rigidbody to identify whether it hit the gameObject, it triggers to kick it and kickable objects would trigger to explode as it touches with the player.
+
 
 ### Milestone 2
 TODO.
