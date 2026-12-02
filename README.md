@@ -16,7 +16,8 @@ Playtest: Overall, the game is well structured, as I could see the check marks a
 
 
 #### Report 2
-TODO.
+
+Playtest: For this project it was clear and all the materials are included which I could simply figure out which part is which. I like the design of the map it is unqiue and well designed. One of the improvement could be add more animations to make it more smoother so that the animations are not weird. Overall, jumps and kicking the objects are pretty clear and well built. I am excited to playtest the final project.
 
 ### Milestone 2
 #### Report 1
