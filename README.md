@@ -20,6 +20,9 @@ Playtest: Overall, the game is well structured, as I could see the check marks a
 Playtest: For this project it was clear and all the materials are included which I could simply figure out which part is which. I like the design of the map it is unqiue and well designed. One of the improvement could be add more animations to make it more smoother so that the animations are not weird. Overall, jumps and kicking the objects are pretty clear and well built. I am excited to playtest the final project.
 
 ### Milestone 2
+
+For the Milestone 2, I had difficulty on the items as the KickAttack() hits the Kickable() obejects, have the VFX effect with the explosion, but also having the scores on it depends on the rarity. First of all, I thought the visual elements of the score board should be in the HUD, so that it could display the scores, but as I mention in the HUD, it did not changed, because I had to also work on the GameController() and Kickable(), which struggled me as I thought I had to work on the HD script. Nevertheless, as the score should be changed by the trigger which means that the Kickable() items should be triggered to add the score point. According to the information, I had to use enum, to categorize the rarity, and applying to the display was related. In GameController() the switch statement adjust the score that is displayed in HD. 
+
 #### Report 1
 TODO.
 
